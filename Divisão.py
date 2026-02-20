@@ -1,0 +1,14 @@
+# Divisão
+
+print("#################################################################")
+print("                        Divisão                        ")
+
+a = input("Entre com o primeiro número e tecle enter ")
+b = input("Entre com o segundo número e tecle enter ")
+
+a= int(a)
+b= int(b)
+
+
+print(a / b)
+input()
